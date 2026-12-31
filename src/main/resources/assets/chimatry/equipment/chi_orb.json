@@ -1,0 +1,10 @@
+{
+  "layers": {
+    "humanoid": [
+      { "texture": "chimatry:chi_orb" }
+    ],
+    "humanoid_leggings": [
+      { "texture": "chimatry:chi_orb" }
+    ]
+  }
+}

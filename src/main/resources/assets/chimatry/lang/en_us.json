@@ -1,5 +1,15 @@
 {
   "item.chimatry.chi_orb":"Chi Orb",
 
+  "item.chimatry.chima_gold_helmet":"Chima Gold Helmet",
+  "item.chimatry.chima_gold_chestplate":"Chima Gold Chestplate",
+  "item.chimatry.chima_gold_leggings":"Chima Gold Leggings",
+  "item.chimatry.chima_gold_boots":"Chima Gold Boots",
+
+  "item.chimatry.chima_chi_helmet":"Chima Chi Helmet",
+  "item.chimatry.chima_chi_chestplate":"Chima Chi Chestplate",
+  "item.chimatry.chima_chi_leggings":"Chima Chi Leggings",
+  "item.chimatry.chima_chi_boots":"Chima Chi Boots",
+
   "itemgroup.chimatry.chima_items": "Chima Items"
 }

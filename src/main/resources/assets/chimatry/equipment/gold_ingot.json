@@ -1,0 +1,10 @@
+{
+  "layers": {
+    "humanoid": [
+      { "texture": "chimatry:gold_ingot" }
+    ],
+    "humanoid_leggings": [
+      { "texture": "chimatry:gold_ingot" }
+    ]
+  }
+}

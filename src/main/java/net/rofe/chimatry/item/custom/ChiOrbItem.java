@@ -13,6 +13,7 @@ import net.minecraft.util.ActionResult;
 import net.minecraft.util.Hand;
 import net.minecraft.world.World;
 import net.minecraft.item.ItemStack;
+import net.rofe.chimatry.item.ModItems;
 import org.jetbrains.annotations.Nullable;
 
 public class ChiOrbItem extends Item {
@@ -24,7 +25,7 @@ public class ChiOrbItem extends Item {
     public ActionResult use(World world, PlayerEntity user, Hand hand) {
         if (!world.isClient()) {
 
-            if (user.getEquippedStack(EquipmentSlot.CHEST).isOf(Items.DIAMOND_CHESTPLATE)) {
+            if (user.getEquippedStack(EquipmentSlot.CHEST).isOf(ModItems.CHIMA_GOLD_CHESTPLATE)) {
 
                 user.addStatusEffect(new StatusEffectInstance(
                         StatusEffects.SPEED,
@@ -45,19 +46,20 @@ public class ChiOrbItem extends Item {
                 if (!user.getAbilities().creativeMode) {
                     user.getStackInHand(hand).decrement(1);
                 }
-                if (user.getEquippedStack(EquipmentSlot.HEAD).isOf(Items.DIAMOND_HELMET))
-                    user.equipStack(EquipmentSlot.HEAD, new ItemStack(Items.NETHERITE_HELMET));
+                if (user.getEquippedStack(EquipmentSlot.HEAD).isOf(ModItems.CHIMA_GOLD_HELMET))
+                    user.equipStack(EquipmentSlot.HEAD, new ItemStack(ModItems.CHIMA_CHI_HELMET));
 
-                user.equipStack(EquipmentSlot.CHEST, new ItemStack(Items.NETHERITE_CHESTPLATE));
 
-                if (user.getEquippedStack(EquipmentSlot.LEGS).isOf(Items.DIAMOND_LEGGINGS))
-                    user.equipStack(EquipmentSlot.LEGS, new ItemStack(Items.NETHERITE_LEGGINGS));
+                user.equipStack(EquipmentSlot.CHEST, new ItemStack(ModItems.CHIMA_CHI_CHESTPLATE));
 
-                if (user.getEquippedStack(EquipmentSlot.FEET).isOf(Items.DIAMOND_BOOTS))
-                    user.equipStack(EquipmentSlot.FEET, new ItemStack(Items.NETHERITE_BOOTS));
+                if (user.getEquippedStack(EquipmentSlot.LEGS).isOf(ModItems.CHIMA_GOLD_LEGGINGS))
+                    user.equipStack(EquipmentSlot.LEGS, new ItemStack(ModItems.CHIMA_CHI_LEGGINGS));
+
+                if (user.getEquippedStack(EquipmentSlot.FEET).isOf(ModItems.CHIMA_GOLD_BOOTS))
+                    user.equipStack(EquipmentSlot.FEET, new ItemStack(ModItems.CHIMA_CHI_BOOTS));
 
             } else {
-                user.sendMessage(Text.translatable("§cNeeds Diamond Chestplate§r"), true);
+                user.sendMessage(Text.translatable("§cNeeds Chima Gold Chestplate§r"), true);
                 return ActionResult.FAIL;
             }
         }
@@ -70,17 +72,18 @@ public class ChiOrbItem extends Item {
     public void inventoryTick(ItemStack stack, ServerWorld world, Entity entity, @Nullable EquipmentSlot slot) {
         if (entity instanceof PlayerEntity player) {
             if (!(player.hasStatusEffect(StatusEffects.SPEED) && player.hasStatusEffect(StatusEffects.STRENGTH))) {
-                if (player.getEquippedStack(EquipmentSlot.HEAD).isOf(Items.NETHERITE_HELMET))
-                    player.equipStack(EquipmentSlot.HEAD, new ItemStack(Items.DIAMOND_HELMET));
 
-                if (player.getEquippedStack(EquipmentSlot.CHEST).isOf(Items.NETHERITE_CHESTPLATE))
-                    player.equipStack(EquipmentSlot.CHEST, new ItemStack(Items.DIAMOND_CHESTPLATE));
+                if (player.getEquippedStack(EquipmentSlot.HEAD).isOf(ModItems.CHIMA_CHI_HELMET))
+                    player.equipStack(EquipmentSlot.HEAD, new ItemStack(ModItems.CHIMA_GOLD_HELMET));
 
-                if (player.getEquippedStack(EquipmentSlot.LEGS).isOf(Items.NETHERITE_LEGGINGS))
-                    player.equipStack(EquipmentSlot.LEGS, new ItemStack(Items.DIAMOND_LEGGINGS));
+                if (player.getEquippedStack(EquipmentSlot.CHEST).isOf(ModItems.CHIMA_CHI_CHESTPLATE))
+                    player.equipStack(EquipmentSlot.CHEST, new ItemStack(ModItems.CHIMA_GOLD_CHESTPLATE));
 
-                if (player.getEquippedStack(EquipmentSlot.FEET).isOf(Items.NETHERITE_BOOTS))
-                    player.equipStack(EquipmentSlot.FEET, new ItemStack(Items.DIAMOND_BOOTS));
+                if (player.getEquippedStack(EquipmentSlot.LEGS).isOf(ModItems.CHIMA_CHI_LEGGINGS))
+                    player.equipStack(EquipmentSlot.LEGS, new ItemStack(ModItems.CHIMA_GOLD_LEGGINGS));
+
+                if (player.getEquippedStack(EquipmentSlot.FEET).isOf(ModItems.CHIMA_CHI_BOOTS))
+                    player.equipStack(EquipmentSlot.FEET, new ItemStack(ModItems.CHIMA_GOLD_BOOTS));
 
             }
         }

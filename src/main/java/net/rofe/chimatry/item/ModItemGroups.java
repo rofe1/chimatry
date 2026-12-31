@@ -16,6 +16,16 @@ public class ModItemGroups {
                     .displayName(Text.translatable("itemgroup.chimatry.chima_items"))
                     .entries((displayContext, entries) -> {
                         entries.add(ModItems.CHI_ORB);
+
+                        entries.add(ModItems.CHIMA_GOLD_HELMET);
+                        entries.add(ModItems.CHIMA_GOLD_CHESTPLATE);
+                        entries.add(ModItems.CHIMA_GOLD_LEGGINGS);
+                        entries.add(ModItems.CHIMA_GOLD_BOOTS);
+
+                        entries.add(ModItems.CHIMA_CHI_HELMET);
+                        entries.add(ModItems.CHIMA_CHI_CHESTPLATE);
+                        entries.add(ModItems.CHIMA_CHI_LEGGINGS);
+                        entries.add(ModItems.CHIMA_CHI_BOOTS);
                     }).build());
 
     public static void registerITemGroups(){
